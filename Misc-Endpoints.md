@@ -1,5 +1,3 @@
-# Misc Endpoints
-
 ### `GET /v1/scoreboard`
 
 Get all user score changes with timestamps  
