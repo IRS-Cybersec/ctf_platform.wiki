@@ -1,7 +1,6 @@
 # API Documentation (0.9.5)
 
 ***Last updated on 19/8/2021*** 
-*Refer to the side-menus at the sidebar to view information on the various endpoints*
 
 ## General Notes
 
