@@ -1,5 +1,3 @@
-# Challenge Endpoints
-
 ### `GET /v1/challenge/list`
 
 Show all available challenges, sorted by category  
