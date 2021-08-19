@@ -1,4 +1,3 @@
-## Rough Usage Guide
 - Clone the `/client` and `/api` directories to the places where you want to host the client and API. You can use something like `nginx` to host and serve the files
 
 ### Client
