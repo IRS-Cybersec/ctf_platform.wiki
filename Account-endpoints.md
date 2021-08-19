@@ -1,5 +1,3 @@
-# Account Endpoints
-
 ### `POST /v1/account/create`
 
 Creates a new account
