@@ -14,8 +14,15 @@ mkdir /var/www/ctf_platform && mkdir /var/www/ctf_platform/api && mkdir /var/www
 git clone https://github.com/IRS-Cybersec/ctf_platform.git
 cd ctf_platform
 cp -R api /var/www/ctf_platform/api
-cd /var/www/ctf_platform/api
 ```
+
+## Setting Up The API
+```
+cd /var/www/ctf_platform/api
+npm i
+
+```
+
 
 ### Client
 - Install [NodeJS](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions)
