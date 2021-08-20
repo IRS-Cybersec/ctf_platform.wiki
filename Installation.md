@@ -1,4 +1,21 @@
-- Clone the `/client` and `/api` directories to the places where you want to host the client and API. You can use something like `nginx` to host and serve the files
+# Manual Installation
+
+## Dependencies
+- Nodejs
+- A web server such as Nginx
+
+## Get and Move Stuff To the Right Places
+We are going to assume we are creating a folder called "ctf_platform" in the web server folder (/var/www) and dump everything there
+
+We will set-up the **API first** as the client needs to be built manually later on to point to the right API address
+```bash
+mkdir /var/www/ctf_platform && mkdir /var/www/ctf_platform/api && mkdir /var/www/ctf_platform/client
+
+git clone https://github.com/IRS-Cybersec/ctf_platform.git
+cd ctf_platform
+cp -R api /var/www/ctf_platform/api
+cd /var/www/ctf_platform/api
+```
 
 ### Client
 - Install [NodeJS](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions)
