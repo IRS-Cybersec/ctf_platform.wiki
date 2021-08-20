@@ -1,8 +1,21 @@
+# Development Deployment
+
+## Dependencies
+- Nodejs
+- MongoDB
+
+## Get Stuff
+```bash
+git clone https://github.com/IRS-Cybersec/ctf_platform.git
+cd ctf_platform
+```
+
 # Manual Deployment
 
 ## Dependencies
 - Nodejs
 - A web server such as Nginx
+- MongoDB
 
 ## Get and Move Stuff To the Right Places
 We are going to assume we are creating a folder called "ctf_platform" in the web server folder (/var/www) and dump everything there
