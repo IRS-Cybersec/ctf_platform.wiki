@@ -31,6 +31,7 @@ npm start
 
 ### Footnotes:
 - You will likely want to change the Sieberrsec CTF logos to your own logos, and `window.ipAddress` in `/client/public/index.html` to point to your own API address
+- A variable (`production`) in `/client/public/index.html` determines whether to use `localhost:20001` as the API address, or to use the production ip address specified by you
 - The API will automatically insert Validation & Indexes into MongoDB
 
 -----
