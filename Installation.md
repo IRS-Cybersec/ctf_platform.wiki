@@ -1,3 +1,4 @@
+_**Note:**_ There might be issues when installing [sharp](https://sharp.pixelplumbing.com/install) (an image processing library for profile pictures in the API) on Windows. You can remove this library if you don't need profile pictures and it will not affect the overall API.
 # Development Deployment
 
 ## Dependencies
@@ -21,6 +22,7 @@ cd ../api && npm i
 ```
 # Starting the API
 cd api
+npm install -g nodemon
 npm run dev
 
 # Starting the client
@@ -44,7 +46,7 @@ npm start
 - A web server (we will be using Nginx here)
 
 ## Get and Move Stuff To the Right Places
-We are going to assume we are creating a folder called "ctf_platform" in the web server folder (/var/www) and dump everything there
+We are going to assume we are on an **Ubuntu Server**. We will be creating a folder called "ctf_platform" in the web server folder (/var/www) and dump everything there
 
 We will set-up the **API first** as the client needs to be built manually later on to point to the right API address
 ```bash
@@ -59,7 +61,6 @@ cp -R api /var/www/ctf_platform/api
 ```
 cd /var/www/ctf_platform/api
 npm i
-
 ```
 
 
