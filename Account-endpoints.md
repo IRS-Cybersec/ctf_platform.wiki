@@ -34,10 +34,16 @@ Deletes multiple accounts (or own account)
 Authenticated // Permissions: 2 for deleting other accounts
 
 #### Input
-
+Admin Input:
 ```json
 {
 	"users": ["username1 to delete", "user2"...]
+}
+```
+If deleting own account:
+```json
+{
+	"password": "user_password"
 }
 ```
 
@@ -51,7 +57,7 @@ Authenticated // Permissions: 2 for deleting other accounts
 
 #### Remarks
 
-* If `users` is empty, the own user will be deleted
+* If `users` is empty, the **own user will be deleted**
 * `users` can only be defined by a user with permissions level 2
 * If `users` is defined, the own user's account cannot be deleted as a precaution
 * This endpoint is very slow
@@ -62,6 +68,7 @@ Authenticated // Permissions: 2 for deleting other accounts
 | ------------- | ------------------------------------------------------------ |
 | `permissions` | The logged-in user does not have sufficient permissions to delete another user |
 | `not_found`   | None of the users supplied exist                             |
+| `wrong_password`   | The password the user entered to delete their own account was incorrect                            |
 
 ### `POST /v1/account/taken/username`
 
@@ -251,6 +258,35 @@ None
 | Error         | Definition                                                   |
 | ------------- | ------------------------------------------------------------ |
 | `permissions` | The logged-in user does not have sufficient permissions to list all users |
+
+### `POST /v1/account/adminChangePassword`
+
+Changes the password of an account
+Authenticated // Permissions: 2
+
+#### Input
+
+```json
+{
+	"username": "USERNAME_OF_ACCOUNT_TO_CHANGE",
+	"password": "new_password"
+}
+```
+
+#### Output
+
+```json
+{
+	"success": true
+}
+```
+
+#### Errors
+
+| Error          | Definition                                                   |
+| -------------- | ------------------------------------------------------------ |
+| `permissions`  | The logged-in user does not have sufficient permissions to change another user's permission |
+| `empty-password` | The password field is empty                             |
 
 ### `POST /v1/account/permissions`
 
