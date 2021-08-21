@@ -162,5 +162,5 @@ In order to get an admin account, you will have to manually use the Mongo shell 
 ```
 mongo
 use ctf
-db.users.updateOne({
+db.users.updateOne({username: "USER", {$set: {type: 2}})
 ```
