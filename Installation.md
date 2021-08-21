@@ -4,18 +4,42 @@
 - Nodejs
 - MongoDB
 
-## Get Stuff
+## Get The Repo
 ```bash
 git clone https://github.com/IRS-Cybersec/ctf_platform.git
-cd ctf_platform
 ```
 
-# Manual Deployment
+## Install Stuff
+```
+cd ctf_platform
+cd client && npm i
+cd ../api && npm i
+```
+
+## Start the API & React dev server
+*Please make sure that your MongoDB server is running beforehand on `localhost:20001`* [Setting up MongoDB](https://docs.mongodb.com/manual/installation/)
+```
+# Starting the API
+cd api
+npm run dev
+
+# Starting the client
+cd client
+npm start
+```
+**Start development 😄** 
+
+### Footnotes:
+- You will likely want to change the Sieberrsec CTF logos to your own logos, and `window.ipAddress` in `/client/public/index.html` to point to your own API address
+- The API will automatically insert Validation & Indexes into MongoDB
+
+-----
+# Manual Production Deployment
 
 ## Dependencies
 - Nodejs
-- A web server such as Nginx
 - MongoDB
+- A web server (we will be using Nginx here)
 
 ## Get and Move Stuff To the Right Places
 We are going to assume we are creating a folder called "ctf_platform" in the web server folder (/var/www) and dump everything there
