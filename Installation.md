@@ -105,6 +105,7 @@ server {
 }
 ```
 
+Then link the virutal host config & restart nginx
 ```bash
 sudo ln -s /etc/nginx/sites-available/ctf /etc/nginx/sites-enabled/
 nginx -t #Make sure there are no errors in the nginx config file
@@ -140,7 +141,7 @@ server {
 
     root /var/www/ctf_platform/client;
 
-    server_name YOUR_DOMAIN_NAME;
+    server_name YOUR_DOMAIN_NAME; # <--- Replace this with your domain name!!!
 
     location / {
         try_files $uri $uri/ /index.html;
@@ -148,13 +149,18 @@ server {
 }
 ```
 
-### Client
-- Install [NodeJS](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions)
-- Run `npm i` inside `/client` to install the dependencies
-- Modify `window.ipAddress` inside `/client/src/app.js` to wherever your API is hosted at
-- Make any other modifications you want in `src` and then `npm run build` to compile the client. 
-- The resulting client files will be located in `/client/build`. Copy them into a place where you can serve them to the web.
-### Server
-- Install MongoDB by following [this](https://www.digitalocean.com/community/tutorials/how-to-install-mongodb-on-ubuntu-18-04) and [NodeJS](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions) (if you haven't)
-- Run `npm i` inside `/api` to install the dependencies
-- Use `pm2` or anything else to run `api.js` in the background (E.g `pm2 start api.js`)
+Then link the virutal host config & restart nginx
+```bash
+sudo ln -s /etc/nginx/sites-available/ctf /etc/nginx/sites-enabled/
+nginx -t #Make sure there are no errors in the nginx config file
+systemctl restart nginx
+```
+
+Congratulations! The platform should now be accessible at `YOUR_DOMAIN_NAME` which connects to `api.YOUR_SERVER_DOMAIN.com` for the API. If you want HTTPS , you can consider looking at installing and setting up `[Certbot](https://certbot.eff.org/)` or `[acme.sh](https://github.com/acmesh-official/acme.sh)`.
+
+In order to get an admin account, you will have to manually use the Mongo shell to set a user's `type` to `2`. Example:
+```
+mongo
+use ctf
+db.users.updateOne({
+```
