@@ -156,7 +156,7 @@ nginx -t #Make sure there are no errors in the nginx config file
 systemctl restart nginx
 ```
 
-Congratulations! The platform should now be accessible at `YOUR_DOMAIN_NAME` which connects to `api.YOUR_SERVER_DOMAIN.com` for the API. If you want HTTPS , you can consider looking at installing and setting up `[Certbot](https://certbot.eff.org/)` or `[acme.sh](https://github.com/acmesh-official/acme.sh)`.
+Congratulations! The platform should now be accessible at `YOUR_DOMAIN_NAME` which connects to `api.YOUR_SERVER_DOMAIN.com` for the API. If you want HTTPS , you can consider looking at installing and setting up [Certbot](https://certbot.eff.org/) or [acme.sh](https://github.com/acmesh-official/acme.sh).
 
 In order to get an admin account, you will have to manually use the Mongo shell to set a user's `type` to `2`. Example:
 ```
