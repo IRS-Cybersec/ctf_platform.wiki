@@ -1,5 +1,3 @@
-# Development Deployment
-
 ## Dependencies
 - [Nodejs](https://nodejs.org/en/)
 - [MongoDB](https://docs.mongodb.com/manual/installation/)
