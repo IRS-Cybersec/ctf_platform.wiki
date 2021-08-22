@@ -1,5 +1,7 @@
 * [Home](https://github.com/IRS-Cybersec/ctf_platform/wiki)
 * [Installation](https://github.com/IRS-Cybersec/ctf_platform/wiki/Installation)
+  * [Development Deployment](https://github.com/IRS-Cybersec/ctf_platform/wiki/Development-Deployment)
+  * [Manual Production Deployment](https://github.com/IRS-Cybersec/ctf_platform/wiki/Manual-Production-Deployment)
 * [API Documentation](https://github.com/IRS-Cybersec/ctf_platform/wiki/API-Documentation)
   * [Account Endpoints](https://github.com/IRS-Cybersec/ctf_platform/wiki/Account-endpoints)
   * [Challenge Endpoints](https://github.com/IRS-Cybersec/ctf_platform/wiki/Challenge-Endpoints)
