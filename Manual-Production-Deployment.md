@@ -21,6 +21,13 @@ cp -a api/. /var/www/ctf_platform/api
 cd /var/www/ctf_platform/api
 npm i
 ```
+
+**Important:** Change `SECRET=` and `SALT=` inside `.env` to any **secure random value** (can be any length)
+```bash
+openssl rand -base64 32 # use something to generate the secure random
+nano .env # use anything to edit the values inside .env 
+```
+
 We will be using `pm2` to run the API. Please ensure that `MongoDB` Server is running so that the API can connect to itr
 ```bash
 npm i pm2 -g
