@@ -133,3 +133,5 @@ mongo
 use ctf
 db.users.updateOne({username: "USER", {$set: {type: 2}})
 ```
+
+You can change the path where you want to host profile pictures inside the admin panel. (Admin > Users > Profile Upload Path)
