@@ -52,6 +52,8 @@ server {
 
     server_name api.YOUR_SERVER_DOMAIN.com; # <--- Replace this with your domain!!!
 
+    # This is the path where profile pictures will be hosted by default (i.e /var/www/ctf_platform/static/uploads/profile/
+    # Please ensure that this is an EXISTING FOLDER
     location /uploads/profile/ {
         root /var/www/ctf_platform/static;
         try_files $uri /uploads/profile/default.webp; #Replace this path with where you host your default profile picture
