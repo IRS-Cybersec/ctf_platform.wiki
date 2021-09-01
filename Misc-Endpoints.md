@@ -310,7 +310,6 @@ The communication protocol is likely to change if more websocket features are re
 - If the client fails to auth with the socket endpoint within 5 seconds, the client is disconnected forcefully
 - If the account hits the `max-connections` error, the server will disconnect clients from that account till the allowed limit.
 - Once the initialisation is completed, the client will receive any socket broadcasts from the server
-
 - A `score` packet is sent whenever a new hint is bought/challenge is solved to update the live scoreboard:
 
   ```json
