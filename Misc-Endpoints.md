@@ -206,7 +206,7 @@ No input required
 #### Remarks
 
 * Please get the initial state of settings from `GET /account/disableStates` and `GET /challenges/disableStates`
-* List of valid settings: `["registerDisable", "adminShowDisable", "submissionDisabled", "uploadSize", "uploadPath"]`
+* List of valid settings: `["registerDisable", "adminShowDisable", "submissionDisabled", "uploadSize", "uploadPath", "maxSockets"]`
 
 ### `POST /profile/upload`
 
