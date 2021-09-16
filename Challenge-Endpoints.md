@@ -448,7 +448,7 @@ Authenticated // Permissions: 1
 #### Remarks
 
 * File uploads have not been implemented
-* Validation: `name`, `category`, `description`, `points`, `dynamic` and at least one `flags` are required fields
+* Validation: `name`, `category`, `description`, `points`, `visibility`, `dynamic` and at least one `flags` are required fields
 * Validation must be done on the client side as the server does not produce meaning output (integers are passed through `parseInt`)
 
 #### Errors
