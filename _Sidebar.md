@@ -2,7 +2,7 @@
 * [Installation](https://github.com/IRS-Cybersec/ctf_platform/wiki/Installation)
   * [Development Deployment](https://github.com/IRS-Cybersec/ctf_platform/wiki/Development-Deployment)
   * [Manual Production Deployment](https://github.com/IRS-Cybersec/ctf_platform/wiki/Manual-Production-Deployment)
-* [Usage Documentation](https://github.com/IRS-Cybersec/ctf_platform/wiki/API-Documentation)
+* [Usage Documentation](https://github.com/IRS-Cybersec/ctf_platform/wiki/Usage-Documentation)
   * [Accounts](https://github.com/IRS-Cybersec/ctf_platform/wiki/Accounts-Info)
 * [API Documentation](https://github.com/IRS-Cybersec/ctf_platform/wiki/API-Documentation)
   * [Account Endpoints](https://github.com/IRS-Cybersec/ctf_platform/wiki/Account-endpoints)
