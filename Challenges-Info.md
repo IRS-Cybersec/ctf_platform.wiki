@@ -14,5 +14,4 @@ You can opt to enable dynamic scoring for a challenge by enabling the `Dynamic S
 
 Dynamic scoring is implemented based on ctfd's parabolic decay formula [here](https://docs.ctfd.io/tutorials/creating-dynamic-value-challenges/).
 
-If you choose this option, the `Challenge Points` field value is set to `Initial Points` on submit
-
+If you choose this option, the `Challenge Points` field value will be disabled
