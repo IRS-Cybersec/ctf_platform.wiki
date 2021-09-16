@@ -504,10 +504,9 @@ Authenticated // Permissions: 2
 #### Remarks
 
 * All fields other than `chall` are optional.
-* **All entries must be filled with the original data as well**
+* **All entries must be filled with the original data as well** (Entries which are marked as `''`, an empty string, will be treated that the user wants to delete that entry)
   * e.g. to add a new flag, input `["old flag", "new flag"]`
   * Deletes hint purchases **without compensation** if this is not done (but can also be used to award hints to users)
-* No way to edit solves yet
 * File uploads have not been implemented
 * Validation must be done on the client side as the server does not produce meaning output (integers are passed **not** through `parseInt` - perform on client side)
 
