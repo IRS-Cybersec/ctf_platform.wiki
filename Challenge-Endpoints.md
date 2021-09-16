@@ -20,6 +20,7 @@ No input required
 			"_id": "CATEGORY_NAME",
 			"challenges": [
 				{
+                                        "_id": "CHALLENGE_ID",
 					"name": "CHALLENGE_NAME",
 					"points": "int",
 					"solved": "bool",
@@ -40,6 +41,7 @@ No input required
 			"_id": "CATEGORY_NAME",
 			"challenges": [
 				{
+                                        "_id": "CHALLENGE_ID",
 					"name": "CHALLENGE_NAME",
 					"points": "int",
 					"solved": "bool",
@@ -73,6 +75,7 @@ GET /v1/challenge/list/CATEGORY_NAME
 	"success": true,
 	"challenges": [
 		{
+                        "_id": "CHALLENGE_ID",
 			"name": "CHALLENGE_NAME",
 			"points": "int",
 			"solved": "bool",
@@ -177,6 +180,7 @@ No input required
 	"success": true,
 	"challenges": [
 		{
+                        "_id": "CHALLENGE_ID",
 			"name": "CHALLENGE_NAME",
 			"category": "CHALLENGE_CATEGORY",
 			"points": "int",
@@ -185,6 +189,7 @@ No input required
             "requires": "chall"
 		},
 		{
+                        "_id": "CHALLENGE_ID",
 			"name": "CHALLENGE_NAME",
 			"category": "CHALLENGE_CATEGORY",
 			"points": "int",
@@ -214,7 +219,7 @@ Authenticated
 #### Input
 
 ```
-GET: /v1/challenge/show/CHALLENGE_NAME
+GET: /v1/challenge/show/CHALLENGE_ID
 ```
 
 #### Output
@@ -272,7 +277,7 @@ Authenticated // Permissions: 2
 #### Input
 
 ```
-GET: /v1/challenge/show/CHALLENGE_NAME/detailed
+GET: /v1/challenge/show/CHALLENGE_ID/detailed
 ```
 
 #### Output
@@ -281,6 +286,7 @@ GET: /v1/challenge/show/CHALLENGE_NAME/detailed
 {
 	"success": true,
 	"challenge": {
+                "_id": "CHALLENGE_ID",
 		"name": "CHALLENGE_NAME",
 		"category": "CHALLENGE_CATEGORY",
 		"description": "CHALLENGE_DESCRIPTION (HTML)",
@@ -314,7 +320,11 @@ GET: /v1/challenge/show/CHALLENGE_NAME/detailed
 					"USERNAME"
 				]
 			}
-		]
+		],
+                "dynamic": true // whether the challenge uses dynamic scoring
+                "initial": 100 // initial score for dynamic challs
+                "minSolves": 10 // number of solves for the challenge till it decays till the minimum score below
+                "minimum": 50 // minimum score to decay to for dynamic challs                
 	}
 }
 ```
@@ -334,7 +344,7 @@ Authenticated
 ```
 {
 	"id": "int",
-	"chall": "CHALLENGE_NAME"
+	"chall": "CHALLENGE_ID"
 }
 ```
 
@@ -357,7 +367,7 @@ Authenticated
 
 | Error                              | Definition                                                   |
 | ---------------------------------- | ------------------------------------------------------------ |
-| `not-found`                        | The `CHALLENGE_NAME` specified was invalid                   |
+| `not-found`                        | The `CHALLENGE_ID` specified was invalid                   |
 | `out-of-range`                     | The `id` field is too large or too small (minimum is 0)      |
 | `required-challenge-not-found`     | The required challenge was not found. This likely means that the challenge that should be solved to unlock this challenge has been deleted/no longer exists |
 | `required-challenge-not-completed` | The user has yet to completed the required challenge to unlock this challenge |
@@ -372,7 +382,7 @@ Authenticated
 ```
 {
 	"flag": "FLAG_TO_BE_SUBMITTED",
-	"chall": "CHALLENGE_NAME"
+	"chall": "CHALLENGE_ID"
 }
 ```
 
@@ -393,7 +403,7 @@ Authenticated
 
 | Error                              | Definition                                                   |
 | ---------------------------------- | ------------------------------------------------------------ |
-| `not-found`                        | The `CHALLENGE_NAME` specified was invalid                   |
+| `not-found`                        | The `CHALLENGE_ID` specified was invalid                   |
 | `submitted`                        | This challenge was already solved                            |
 | `exceeded`                         | The user has already exceeded the maximum number of attempts allowed |
 | `submission-disabled`              | Challenge submission has been disabled by the admin and no new submissions are allowed |
@@ -467,6 +477,7 @@ Authenticated // Permissions: 2
 #### Input
 ```json
 {
+        "id": "CHALLENGE_ID",
 	"chall": "CHALLENGE_NAME",
 	"name": "NEW_CHALLENGE_NAME",
 	"category": "NEW_CATEGORIES",
@@ -518,7 +529,7 @@ Authenticated // Permissions: 2
 
 | Error         | Definition                                                   |
 | ------------- | ------------------------------------------------------------ |
-| `notfound`    | The `CHALLENGE_NAME` specified was invalid                   |
+| `notfound`    | The `CHALLENGE_ID` specified was not found               |
 | `permissions` | The logged-in user does not have sufficient permissions to edit a challenge |
 
 ### `POST /v1/challenge/edit/visibility`
@@ -530,7 +541,7 @@ Authenticated // Permissions: 2
 
 ```json
 {
-	"challenges": ["chall1", "chall2"...]
+	"challenges": ["CHALLENGE_ID1", "CHALLENE_ID2"...]
 }
 ```
 
@@ -546,7 +557,7 @@ Authenticated // Permissions: 2
 
 | Error         | Definition                                                   |
 | ------------- | ------------------------------------------------------------ |
-| `notfound`    | The `CHALLENGE_NAME` specified was invalid                   |
+| `notfound`    | The `CHALLENGE_ID` specified was invalid                   |
 | `permissions` | The logged-in user does not have sufficient permissions to edit a challenge |
 | `validation`  | Check that the input is an array                             |
 
@@ -575,7 +586,7 @@ Authenticated // Permissions: 2
 
 | Error         | Definition                                                   |
 | ------------- | ------------------------------------------------------------ |
-| `notfound`    | The `CHALLENGE_NAME` specified was invalid                   |
+| `notfound`    | The `CATEGORY_NAME` specified was invalid                   |
 | `permissions` | The logged-in user does not have sufficient permissions to edit a challenge |
 
 ### `POST /v1/challenge/delete`
@@ -583,12 +594,10 @@ Authenticated // Permissions: 2
 Delete a list of challenges  
 Authenticated // Permissions: 2
 
-**Does not delete cleanly**
-
 #### Input
 ```json
 {
-	"chall": ["CHALLENGE_NAME", "chall2"...]
+	"chall": ["CHALLENGE_ID", "CHALLENGE_ID2"...]
 }
 ```
 
@@ -599,6 +608,9 @@ Authenticated // Permissions: 2
 	"success": true
 }
 ```
+
+#### Remarks
+- Deletes transaction records for the challenges as well. Hence, any points earned from this challenge, and any hints taken from this challenge are refunded.
 
 #### Errors
 
