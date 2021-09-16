@@ -35,35 +35,6 @@ No input required
 * This endpoint is probably very slow (needs to look through every document)
 * `points` is non-zero
 
-### `GET /v1/scores`
-
-Get all user scores  
-Authenticated
-
-#### Input
-
-```
-No input required
-```
-
-#### Output
-
-```json
-{
-	"success": true,
-	"scores": [
-		{
-			"username": "USERNAME_OF_USER",
-			"points": "int"
-		},
-		{
-			"author": "USERNAME_OF_USER",
-			"points": "int"
-		}
-	]
-}
-```
-
 ### `GET /v1/scoreboard/:username`
 
 Returns the score history of a requested user  
@@ -94,38 +65,6 @@ GET: /v1/scoreboard/USERNAME_OF_USER_TO_CHECK
 			"points": "int"
 		}
 	]
-}
-```
-
-#### Errors
-
-```
-No special errors
-```
-
-### `GET /v1/scores/:username`
-
-Gets the score of a requested user 
-Authenticated
-
-#### Input
-
-```
-GET: /v1/scores/USERNAME_OF_USER_TO_CHECK
-```
-
-#### Output
-
-```json
-{
-	"success": true,
-	"score": 200
-}
-
-// If admin scores are disabled in the admin panel, the following is returned for admins:
-{
-    "success": true,
-    "score": "hidden"
 }
 ```
 
