@@ -16,11 +16,13 @@ No input required
 	"success": true,
 	"scores": [
 		{
+                        "_id": "TRANSACTION_ID",
 			"author": "USERNAME_OF_USER",
 			"timestamp": "TIMESTAMP",
 			"points": "int (positive or negative)"
 		},
 		{
+                        "_id": "TRANSACTION_ID",
 			"author": "USERNAME_OF_USER",
 			"timestamp": "TIMESTAMP",
 			"points": "int (positive or negative)"
@@ -92,7 +94,7 @@ No input required
 	"success": true,
 	"submissions": [
 		{
-			"_id": "SUBMISSION_ID (like 5ed326c62d0f6f32a834f049)",
+			"_id": "TRANSACTION_ID (like 5ed326c62d0f6f32a834f049)",
 			"author": "SUBMITTOR",
 			"challenge": "CHALLENGE_NAME",
 			"timestamp": "TIMESTAMP",
@@ -112,7 +114,7 @@ No input required
 | `permissions` | The logged-in user does not have sufficient permissions to view submissions |
 
 #### Remarks
-* The submission ID is used to delete submissions
+* The transaction ID is used to delete submissions
 
 ### `POST /adminSettings/`
 
