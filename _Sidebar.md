@@ -4,6 +4,7 @@
   * [Manual Production Deployment](https://github.com/IRS-Cybersec/ctf_platform/wiki/Manual-Production-Deployment)
 * [Usage Documentation](https://github.com/IRS-Cybersec/ctf_platform/wiki/Usage-Documentation)
   * [Accounts](https://github.com/IRS-Cybersec/ctf_platform/wiki/Accounts-Info)
+  * [Challenges](https://github.com/IRS-Cybersec/ctf_platform/wiki/Challenges-Info)
 * [API Documentation](https://github.com/IRS-Cybersec/ctf_platform/wiki/API-Documentation)
   * [Account Endpoints](https://github.com/IRS-Cybersec/ctf_platform/wiki/Account-endpoints)
   * [Challenge Endpoints](https://github.com/IRS-Cybersec/ctf_platform/wiki/Challenge-Endpoints)
