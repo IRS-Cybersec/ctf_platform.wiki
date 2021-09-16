@@ -427,9 +427,9 @@ Authenticated // Permissions: 1
 	],
 	"max_attempts": "int",
 	"visibility": "bool",
-    "writeup": "writeup_link",
-    "writeupComplete": true, //whether to show writeup only after challenge is solved
-    "requires": "required challenge to unlock this challenge",
+        "writeup": "writeup_link",
+        "writeupComplete": true, //whether to show writeup only after challenge is solved
+        "requires": "required challenge to unlock this challenge",
         "dynamic": true // whether the challenge uses dynamic scoring
         "initial": 100 // initial score for dynamic challs
         "minSolves": 10 // number of solves for the challenge till it decays till the minimum score below
@@ -487,9 +487,13 @@ Authenticated // Permissions: 2
 	}],
 	"max_attempts": "int",
 	"visibility": "bool",
-    "writeup": "writeup_link",
-    "writeupComplete": true, //See /new for info on this property,
-    "requires": "required_challenge"
+        "writeup": "writeup_link",
+        "writeupComplete": true, //See /new for info on this property,
+        "requires": "required_challenge",
+        "dynamic": true // whether the challenge uses dynamic scoring
+        "initial": 100 // initial score for dynamic challs
+        "minSolves": 10 // number of solves for the challenge till it decays till the minimum score below
+        "minimum": 50 // minimum score to decay to for dynamic challs
 }
 ```
 
