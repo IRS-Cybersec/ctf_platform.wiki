@@ -429,7 +429,11 @@ Authenticated // Permissions: 1
 	"visibility": "bool",
     "writeup": "writeup_link",
     "writeupComplete": true, //whether to show writeup only after challenge is solved
-    "requires": "required challenge to unlock this challenge"
+    "requires": "required challenge to unlock this challenge",
+        "dynamic": true // whether the challenge uses dynamic scoring
+        "initial": 100 // initial score for dynamic challs
+        "minSolves": 10 // number of solves for the challenge till it decays till the minimum score below
+        "minimum": 50 // minimum score to decay to for dynamic challs
 }
 ```
 
@@ -444,7 +448,7 @@ Authenticated // Permissions: 1
 #### Remarks
 
 * File uploads have not been implemented
-* Validation: `name`, `category`, `description`, `points`, and at least one `flags` are required fields
+* Validation: `name`, `category`, `description`, `points`, `dynamic` and at least one `flags` are required fields
 * Validation must be done on the client side as the server does not produce meaning output (integers are passed through `parseInt`)
 
 #### Errors
