@@ -1,5 +1,7 @@
 Challenges can be created/edited via the Admin Panel's Challenges Tab. (`/Admin/Challenges`)
 
+All existing transaction records will be **updated with the new score** on edit.
+
 Challenges are all **referenced by their challenge IDs**
 
 ## Writeup Link
@@ -15,5 +17,3 @@ You can opt to enable dynamic scoring for a challenge by enabling the `Dynamic S
 Dynamic scoring is implemented based on ctfd's parabolic decay formula [here](https://docs.ctfd.io/tutorials/creating-dynamic-value-challenges/).
 
 If you choose this option, the `Challenge Points` field value will be disabled. It will be calculated based on the current no. of solves and the parameters you entered for this challenge.
-
-All existing transaction records will be **updated with the new dynamic score** on edit.
