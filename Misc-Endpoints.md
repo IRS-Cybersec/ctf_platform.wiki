@@ -66,7 +66,35 @@ GET: /v1/scoreboard/USERNAME_OF_USER_TO_CHECK
 			"timestamp": "TIMESTAMP",
 			"points": "int"
 		}
-	]
+	],
+        "hidden": false // whether the user is hidden due to the "disable admin scores" setting. "scores" will be an empty array
+}
+```
+
+#### Errors
+
+```
+No special errors
+```
+
+### `GET /v1/userPoints/:username`
+
+Returns the score of a requested user  
+Authenticated
+
+#### Input
+
+```
+GET: /v1/userPoints/USERNAME_OF_USER_TO_CHECK
+```
+
+#### Output
+
+```json
+{
+	"success": true,
+	"score": 10
+        "hidden": false // whether the user is hidden due to the "disable admin scores" setting. "scores" will be an empty array
 }
 ```
 
