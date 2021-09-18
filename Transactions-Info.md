@@ -1,0 +1,1 @@
+Transactions can be viewed/managed inside the `Transactions` page in the Admin Panel
