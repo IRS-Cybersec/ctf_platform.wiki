@@ -5,7 +5,7 @@ Challenges can be created/edited/managed via the Admin Panel's Challenges Tab. (
 - Challenges are all **referenced by their challenge IDs**
 - You can see a full preview of how the challenge modal looks like by clicking on the `Preview` button at the bottom
 
-# Creating/Editing Challenges
+# Configurable Challenge Properties 🔧 
 
 ## Challenge Category 📃 
 Specify the challenge category this challenge will be in. You can either **Select an existing category** or **enter a new category**
@@ -30,6 +30,7 @@ Challenge description. You can see a preview right below the editor
 Controls whether the challenge is hidden/shown to users (Type 0 type 1 users)
 - Admin users (type 2) can still **view and purchase hints** on **hidden challenges** in the Challenges page
 - Challenges which are hidden have a `Hidden Challenge` text below them in the Challenges page.
+- Hidden challenges **do not accept any solves even from admins**. Admins will get an `Unknown Error` on trying to solve a hidden challenge.
 
 ## Challenge Required 🔒 
 Locks this challenge until the specified challenge has been created.
@@ -50,3 +51,18 @@ You can opt to enable dynamic scoring for a challenge by enabling the `Dynamic S
 Dynamic scoring is implemented based on ctfd's parabolic decay formula [here](https://docs.ctfd.io/tutorials/creating-dynamic-value-challenges/).
 
 If you choose this option, the `Challenge Points` field value will be disabled and **disregarded**. It will be calculated based on the current no. of solves and the dynamic scoring parameters you entered for this challenge on edit/creation. You can see the edited score in the Table afterwards.
+
+# Deleting Challenges 🗑️ 
+You can delete any numbers of challenges at once via the table editor
+- Any hints purchased are refunded
+- Any points gained from flags submitted are also removed
+- Any transaction records for that challenge are deleted
+
+# Managing Categories 📃 
+You can "set the visibility of a category" via the Category Management section. 
+- In reality, this **sets the challenge visibility of all challenges** inside the category with no way of recovering its past visibility
+
+# Various settings 🔧 
+
+## Disable Submissions 🚫 
+Disables any new submissions to challenges. Even for admins. Use this to stop people from submitting after your CTF has ended
