@@ -66,3 +66,7 @@ You can "set the visibility of a category" via the Category Management section.
 
 ## Disable Submissions 🚫 
 Disables any new submissions to challenges. Even for admins. Use this to stop people from submitting after your CTF has ended
+
+## Set Socket Limit 🔢 
+Sets the maximum number of sockets(tabs) that can be connected to the live scoreboard **per account**. This is to help prevent people from hogging up all the sockets for the live scoreboard, especially for large CTFs.
+- If an account hits the limit set, they will get a friendly warning message and the **earliest connected** socket of that account will get disconnected.
