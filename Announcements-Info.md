@@ -4,4 +4,14 @@
 
 ## Managing Announcements
 You can edit/delete/create challenges in the `Announcements` admin panel.
-- Announcement contents **support Markdown & HTML** just like challenge descriptions
+- Supports **Markdown**, **HTML** and **Code blocks with syntax highlighting**
+````
+Simply type the following in the editor:
+```<language>
+```
+
+E.g
+```python
+print("hello world")
+```
+````
