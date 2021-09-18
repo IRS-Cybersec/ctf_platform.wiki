@@ -1,8 +1,8 @@
-Challenges can be created/edited via the Admin Panel's Challenges Tab. (`/Admin/Challenges`)
+Challenges can be created/edited/managed via the Admin Panel's Challenges Tab. (`/Admin/Challenges`)
 
-All existing transaction records will be **updated with the new score** on edit.
-
-Challenges are all **referenced by their challenge IDs**
+### General Notes
+- All existing transaction records will be **updated with the new score** on edit of a challenge's score.
+- Challenges are all **referenced by their challenge IDs**
 
 ## Writeup Link
 Enter a link to a writeup if you want to provide them to the user. There is also the option of only revealing the link after the user has solved the challenge.
