@@ -24,7 +24,17 @@ Enter any number of hints and their respective costs. Hints from top to bottom a
 
 ## Challenge Description ℹ️ 
 Challenge description. You can see a preview right below the editor
-- Supports **Markdown** AND **HTML**
+- Supports **Markdown**, **HTML** and **Code blocks with syntax highlighting**
+````
+Simply type the following in the editor:
+```<language>
+```
+
+E.g
+```python
+print("hello world")
+```
+````
 
 ## Visibility 👁️ 
 Controls whether the challenge is hidden/shown to users (Type 0 type 1 users)
