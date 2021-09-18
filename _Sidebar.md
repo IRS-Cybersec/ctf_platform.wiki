@@ -5,6 +5,7 @@
 * [Usage Documentation](https://github.com/IRS-Cybersec/ctf_platform/wiki/Usage-Documentation)
   * [Accounts](https://github.com/IRS-Cybersec/ctf_platform/wiki/Accounts-Info)
   * [Challenges](https://github.com/IRS-Cybersec/ctf_platform/wiki/Challenges-Info)
+  * [Announcements](https://github.com/IRS-Cybersec/ctf_platform/wiki/Announcements-Info)
 * [API Documentation](https://github.com/IRS-Cybersec/ctf_platform/wiki/API-Documentation)
   * [Account Endpoints](https://github.com/IRS-Cybersec/ctf_platform/wiki/Account-endpoints)
   * [Challenge Endpoints](https://github.com/IRS-Cybersec/ctf_platform/wiki/Challenge-Endpoints)
