@@ -128,10 +128,10 @@ Congratulations! The platform should now be accessible at `YOUR_DOMAIN_NAME` whi
 
 ## Remarks
 In order to get an admin account, you will have to manually use the Mongo shell to set a user's `type` to `2`. Example:
-```
-mongo
-use ctf
-db.users.updateOne({username: "USER", {$set: {type: 2}})
+```bash
+mongo # Open mongosh
+use ctf # Switch to the platform's database
+db.users.updateOne({username: "USER", {$set: {type: 2}}) # Replace USER with the account you want to make an admin
 ```
 
 You can change the path where you want to host profile pictures inside the admin panel. (Admin > Users > Profile Upload Path)
