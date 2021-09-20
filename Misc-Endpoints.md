@@ -125,11 +125,14 @@ No input required
 			"_id": "TRANSACTION_ID (like 5ed326c62d0f6f32a834f049)",
 			"author": "SUBMITTOR",
 			"challenge": "CHALLENGE_NAME",
+                        "challengeID": "CHALLENGE_ID",
 			"timestamp": "TIMESTAMP",
-			"type": "submission/blocked_submission",
+			"type": "submission/blocked_submission/hint",
 			"points": "int",
 			"correct": "bool",
-			"submission": "SUBMITTED_FLAG"
+			"submission": "SUBMITTED_FLAG",
+                        "hint_id": 0, // (optional, only present if it's a hint)
+                        "lastChallengeID": 132
 		}
 	]
 }
@@ -218,11 +221,14 @@ Authenticated // Permissions: 2
 #### Input
 ```json
 {
-	"username": "USER_TO_CREDIT",
-	"chall": "CHALL_NAME",
-	"points": int,
-	"flag": "(optional) FLAG_TO_BE_RECORDED",
-	"force": (optional) bool
+	"author": "SUBMITTOR",
+	"challenge": "CHALLENGE_NAME",
+        "challengeID": "CHALLENGE_ID",
+	"type": "submission/blocked_submission/hint",
+	"points": "int",
+	"correct": "bool",
+	"submission": "SUBMITTED_FLAG",
+        "hint_id": 0, // (optional, only present if it's a hint)
 }
 ```
 
@@ -230,12 +236,8 @@ Authenticated // Permissions: 2
 ```json
 {
 	"success": true,
-	"data": "STRING"
 }
 ```
-Data can be any of the following:
-* `recorded`: the submission was recorde
-* `previous-higher`: the previous score was higher, hence the score was not updated
 
 #### Errors
 | Error         | Definition                                                   |
@@ -243,8 +245,67 @@ Data can be any of the following:
 | `permissions` | The logged-in user does not have sufficient permissions to create submissions |
 
 #### Remarks
-* When `force` is `true`, the API will ignore that the previous submissions had higher scores and will update the score anyways
-* This endpoint will be used for datascience challenges
+* When adding a new transaction, the scoreboard is updated automatically (live)
+
+### `POST /v1/submissions/edit`
+
+Authenticated // Permissions: 2
+
+#### Input
+```json
+{
+        "id": "TRANSACTION_ID",
+	"author": "SUBMITTOR",
+	"challenge": "CHALLENGE_NAME",
+        "challengeID": "CHALLENGE_ID",
+	"type": "submission/blocked_submission/hint",
+	"points": "int",
+	"correct": "bool",
+	"submission": "SUBMITTED_FLAG",
+        "hint_id": 0, // (optional, only present if it's a hint)
+}
+```
+
+#### Output
+```json
+{
+	"success": true,
+}
+```
+
+#### Errors
+| Error         | Definition                                                   |
+| ------------- | ------------------------------------------------------------ |
+| `permissions` | The logged-in user does not have sufficient permissions to create submissions |
+
+#### Remarks
+* When editing a transaction, the scoreboard is updated automatically (live)
+
+### `POST /v1/submissions/delete`
+
+Authenticated // Permissions: 2
+
+#### Input
+```json
+{
+	"ids:" ["CHALLENGE_ID1", ""...]
+}
+```
+
+#### Output
+```json
+{
+	"success": true,
+}
+```
+
+#### Errors
+| Error         | Definition                                                   |
+| ------------- | ------------------------------------------------------------ |
+| `not-found` | A list of transaction ids which were not found. Perhaps cause they were already deleted, please refresh the transaction list. Also contains an additional `ids` property containing said ids. |
+
+#### Remarks
+* When deleting a transaction, the scoreboard is **not** updated automatically. Please ask the users to refresh the page to update the cache.
 
 ### `WEBSOCKET /`
 
