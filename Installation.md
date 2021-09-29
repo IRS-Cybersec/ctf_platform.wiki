@@ -1,5 +1,8 @@
-***Last updated on 21/8/2021***
+***Last updated on 29/9/2021***
 
-_**Note:**_ There might be issues when installing [sharp](https://sharp.pixelplumbing.com/install) (an image processing library for profile pictures in the API) on Windows. You can remove this library if you don't need profile pictures. It will not affect the overall API.
+We highly recommend deploying Sieberrsec CTF Platform using Docker as it automatically adjusts the settings & downloads the dependencies you need for the platform.
 
-Please check out the links on the right sidebar to deploy Sieberrsec CTF Platform for development or production! 😄 
+There are 3 types of deployments methods:
+- Docker Production Deployment (**Recommended**)
+- Docker Local Deployment (for local testing, we recommend this if you are making a few changes and want to test the platform out locally)
+- [Non-Docker/Bare-Metal Development Deployment](https://github.com/IRS-Cybersec/ctf_platform/wiki/Development-Deployment) (**Not Recommended** - This is mainly for contributors of the project who need to make a lot of changes to the codebase without wanting to rebuild the Docker for each change. You will have to edit a few lines of code in order to make this work)
