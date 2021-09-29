@@ -14,10 +14,13 @@ cd ctf_platform
 
 ## Build And Run The Containers
 ```bash
-docker-compose up # Do not use -d (detached mode) for now as there is some important output
+docker-compose up
 ```
 - After the containers are done building, the `client` will be running on `localhost:20002` and the `API` is running on `localhost:20001`.
-- An **admin account** is **automatically created** on initial setup, and the **login details** can be found in the **output on screen**.
+- An **admin account** is **automatically created** on initial setup, and the **login details** can be found in the API docker logs.
+```bash
+docker logs ctf-web-api
+``` 
 - A new secure salt & secret is generated automatically on initial setup as well.
 
 ## Setup Nginx Reverse Proxy
