@@ -39,15 +39,15 @@ docker-compose up -d
 If you want to use pre-saved settings on load, you can create a `config.json` inside `/api` that looks like this:
 ```
 {
-		announcements: 0,
-		challenges: 0,
-		registerDisable: false,
-		adminShowDisable: false,
-		submissionDisabled: false,
-		uploadSize: 512000,
-		latestSolveSubmissionID: 0,
-		maxSockets: 5,
-		uploadPath: "/usr/share/nginx/static/profile"
+  "announcements": 0,
+  "challenges": 0,
+  "registerDisable": false,
+  "adminShowDisable": false,
+  "submissionDisabled": false,
+  "uploadSize": 512000,
+  "latestSolveSubmissionID": 0,
+  "maxSockets": 5,
+  "uploadPath": "/usr/share/nginx/static/profile"
 }
 ```
 The API will automatically **insert these settings** into the cache database
