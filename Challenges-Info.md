@@ -70,7 +70,7 @@ You can delete any numbers of challenges at once via the table editor
 
 # Managing Categories 📃 
 You can "set the visibility of a category" via the Category Management section. 
-- In reality, this **sets the challenge visibility of all challenges** inside the category with no way of recovering its past visibility
+- In V1.1, the visibility of challenges are retained even if you set the visibility of a category. A visible challenge inside a hidden category still **cannot be viewed**
 
 # Various settings 🔧 
 
