@@ -43,6 +43,5 @@ Limits the maximum profile picture size allowed for the users' profile picture (
 - You can **change the default profile picture** by replacing the default profile picture. More info in [installation](https://github.com/IRS-Cybersec/ctf_platform/wiki/Manual-Production-Deployment#setting-up-nginx-reverse-proxy-to-the-api)
 
 ## Profile Picture Upload Path 🖼️ 
-Sets where profile pictures are saved. 
-- Your node process should have sufficient permissions to save files in that folder
-- You would also need to modify **nginx** and the **client** to use the correct path for the images
+Sets where profile pictures are saved inside the docker.
+- Modifying this path will require you to modify the `Dockerfile` to point the volumes to this new path as well. Only edit if you know what you are doing 
