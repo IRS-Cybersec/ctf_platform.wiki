@@ -7,13 +7,13 @@
 Setting up Sieberrsec CTF Platform can be done in a few simple steps. We are going to assume we are on an **Ubuntu Server** in this guide. 
 
 Firstly, clone the repo and move into it
-```
+```bash
 git clone https://github.com/IRS-Cybersec/ctf_platform.git
 cd ctf_platform
 ```
 
 ## Build And Run The Containers
-```
+```bash
 docker-compose up # Do not use -d (detached mode) for now as there is some important output
 ```
 - After the containers are done building, the `client` will be running on `localhost:20002` and the `API` is running on `localhost:20001`.
@@ -23,7 +23,7 @@ docker-compose up # Do not use -d (detached mode) for now as there is some impor
 ## Setup Nginx Reverse Proxy
 We provide an example `nginx` config file (`/ctf_platform.conf)` which you can use as a reference to setup `nginx.conf` or a virtualhost. Simply copy the config over and remember to _restart your nginx server_ after editing the config.
 
-**Important:** Please change `server_name ctf.example.com` to **YOUR.DOMAIN.COM**, or if you are not using any domains, place it as `server_name _`
+**Important:** Please change `server_name ctf.example.com` to `**YOUR.DOMAIN.COM**`, or if you are not using any domains, place it as `server_name _`
 
 Congratulations! The platform should now be accessible at `YOUR.DOMAIN.COM`. If you want HTTPS , you can consider looking at installing and setting up [Certbot](https://certbot.eff.org/) or [acme.sh](https://github.com/acmesh-official/acme.sh).
 
