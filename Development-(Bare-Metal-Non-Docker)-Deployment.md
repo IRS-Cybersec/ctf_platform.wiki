@@ -16,6 +16,10 @@ cd ../api && npm i
 
 ## Change API MongoDB Address
 - Edit `/api/Utils/mongoDB.js` and change the address from `ctf-mongodb:27017` to `localhost:27017`
+  - We recommend adding the following line to your `hosts` file so that it automatically resolves ctf-mongodb to localhost:
+  - ```
+    127.0.0.1 ctf-mongodb # Sieberrsec CTF Development
+    ```
 - (*Please make sure that your MongoDB server is running beforehand on `localhost:27017`*)
 
 ## Start the API & React dev server
