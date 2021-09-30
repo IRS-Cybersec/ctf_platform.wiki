@@ -2,7 +2,7 @@
 * [Installation](https://github.com/IRS-Cybersec/ctf_platform/wiki/Installation)
   * [Docker Production Deployment (Recommended)](https://github.com/IRS-Cybersec/ctf_platform/wiki/Docker-Production-Deployment)
   * [Docker Local Deployment](https://github.com/IRS-Cybersec/ctf_platform/wiki/Docker-Local-Deployment)
-  * [Development (Non Docker) Deployment](https://github.com/IRS-Cybersec/ctf_platform/wiki/Development-Deployment)
+  * [Development (Non Docker) Deployment](https://github.com/IRS-Cybersec/ctf_platform/wiki/Development-(Bare-Metal-Non-Docker)-Deployment)
 * [Usage Documentation](https://github.com/IRS-Cybersec/ctf_platform/wiki/Usage-Documentation)
   * [Accounts](https://github.com/IRS-Cybersec/ctf_platform/wiki/Accounts-Info)
   * [Challenges](https://github.com/IRS-Cybersec/ctf_platform/wiki/Challenges-Info)
