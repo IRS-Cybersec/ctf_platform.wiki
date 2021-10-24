@@ -53,4 +53,4 @@ If you want to use pre-saved settings on load, you can create a `config.json` in
   "uploadPath": "/usr/share/nginx/static/profile"
 }
 ```
-The API will automatically **insert these settings** into the cache database
+The API will automatically **insert these settings** into the cache database. You only need to enter the settings you want to edit on load. Please delete this file after this is completed as it will **load the settings on each restart** and might override any settings you make in the platform afterwards.
