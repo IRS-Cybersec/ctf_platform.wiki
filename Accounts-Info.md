@@ -55,8 +55,10 @@ This enables team mode for the platform.
 - Individuals need not join a team to continue playing
 
 ### Enable Password Reset 🔏
-This enables the "I forgot my password" option in case users forget their password. **Note:** Please ensure that your SMTP server is correctly setup in `Email Settings`
+This enables the "I forgot my password" option in case users forget their password. 
+- **Note:** Please ensure that your SMTP server is correctly setup in `Email Settings`
 
 ### Enable Email Verification 📧
 This forces users to verify their email after creating an account in order to log into the platform
 - This does not affect existing users who might not have previously verified their email before
+- **Note:** Please ensure that your SMTP server is correctly setup in `Email Settings`
