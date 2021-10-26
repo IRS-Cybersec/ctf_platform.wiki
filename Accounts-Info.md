@@ -10,7 +10,6 @@ Simply headed over to the `Settings` page by clicking on the blue area on the si
 
 ### General Notes
 - Usernames & emails must be unique
-- There is currently no way for a user to reset his own password in the event he forgets it. Please kindly assist them by using the change password option for such users
 
 ## Managing Accounts
 You can perform the following operations on accounts inside the `Users` admin panel:
@@ -42,6 +41,22 @@ Limits the maximum profile picture size allowed for the users' profile picture (
 - Set to `0` if you do not want users to upload their own profile pictures
 - You can **change the default profile picture** by replacing the default profile picture. More info in [installation](https://github.com/IRS-Cybersec/ctf_platform/wiki/Manual-Production-Deployment#setting-up-nginx-reverse-proxy-to-the-api)
 
-## Profile Picture Upload Path 🖼️ 
+### Profile Picture Upload Path 🖼️ 
 Sets where profile pictures are saved inside the docker.
 - Modifying this path will require you to modify the `Dockerfile` to point the volumes to this new path as well. Only edit if you know what you are doing 
+
+### Max Team Size 🎎
+Sets the maximum number of members inside a team
+- Note that modifying this setting will not kick out any members in teams which are over the limit
+
+### Enable Teams 🎎
+This enables team mode for the platform. 
+- Users in the same team will have their scores combined
+- Individuals need not join a team to continue playing
+
+### Enable Password Reset 🔏
+This enables the "I forgot my password" option in case users forget their password. **Note:** Please ensure that your SMTP server is correctly setup in `Email Settings`
+
+### Enable Email Verification 📧
+This forces users to verify their email after creating an account in order to log into the platform
+- This does not affect existing users who might not have previously verified their email before
