@@ -8,6 +8,7 @@
   * [Challenges](https://github.com/IRS-Cybersec/ctf_platform/wiki/Challenges-Info)
   * [Announcements](https://github.com/IRS-Cybersec/ctf_platform/wiki/Announcements-Info)
   * [Transactions](https://github.com/IRS-Cybersec/ctf_platform/wiki/Transactions-Info)
+  * [Email Settings](https://github.com/IRS-Cybersec/ctf_platform/wiki/Email-Settings)
   * [Backups](https://github.com/IRS-Cybersec/ctf_platform/wiki/Download-&-Upload-Backup-Data)
 * [API Documentation](https://github.com/IRS-Cybersec/ctf_platform/wiki/API-Documentation)
   * [Account Endpoints](https://github.com/IRS-Cybersec/ctf_platform/wiki/Account-endpoints)
