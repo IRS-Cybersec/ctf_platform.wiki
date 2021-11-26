@@ -24,7 +24,7 @@ docker logs ctf-web-api
 - A new secure salt & secret is generated automatically on initial setup as well.
 
 ## Setup Nginx Reverse Proxy
-We provide an example `nginx` config file (`/ctf_platform.conf)` which you can use as a reference to setup `nginx.conf` or a virtualhost. Simply copy the config over and remember to _restart your nginx server_ after editing the config.
+We provide an example `nginx` config file [ctf_platform.conf](https://github.com/IRS-Cybersec/ctf_platform/blob/master/ctf_platform.conf) which you can use as a reference to setup `nginx.conf` or a virtualhost. Simply copy the config over and remember to _restart your nginx server_ after editing the config.
 
 **Important:** Please change `server_name ctf.example.com` to **`YOUR.DOMAIN.COM`**, or if you are not using any domains, place it as `server_name _`
 
