@@ -2,8 +2,9 @@
 
 ## Managing my Account
 Simply headed over to the `Settings` page by clicking on the blue area on the sidebar and the `Settings` button. There are 3 operations:
-- Upload a profile picture for your account (Note: This might take quite some time to update due to browser caches)
+- Upload a profile picture for your account (Note: This will require a refresh of a browser's tab to reload the cache)
 - Change your password
+- Change Email
 - Delete your own account
 
 # For Admins:
@@ -15,8 +16,11 @@ Simply headed over to the `Settings` page by clicking on the blue area on the si
 You can perform the following operations on accounts inside the `Users` admin panel:
 - Delete any number of accounts
   - This will remove any transaction records by that user and also **any challenges created by that user**
-- Change the user permissions of accounts 
-- Change the user password of accounts
+- Change the permissions of users 
+- Change the password of users
+- Change the email of users
+- Verify/unverify users
+  - *Note: For this option, users are automatically sent a new verification email if **email verification is required** and you **unverify that user**
 
 ## Types of Accounts 🦸 
 There are **3 types** of accounts in Sieberrsec Training Platform.
@@ -25,7 +29,7 @@ There are **3 types** of accounts in Sieberrsec Training Platform.
 - **1 - Challenge Creator User**: Has the additional power of submitting new challenges, but not modifying existing ones
 - **2 - Admin User**: Has full access to the platform via the admin panel. Can **see hidden challenges**
 
-Account permissions can be changed inside the admin panel by an Admin User. An admin account is automatically created on start-up if none are detected in the database (the login details can be found in the Docker output/logs).
+Account permissions can be changed inside the admin panel by an Admin User. An admin account is automatically created on start-up if none are detected in the database (the login details can be found in the `ctf-web-api` Docker logs).
 
 ## Various Settings 🔧 
 
@@ -53,6 +57,9 @@ Sets the maximum number of members inside a team
 This enables team mode for the platform. 
 - Users in the same team will have their scores combined
 - Individuals need not join a team to continue playing
+
+### Disable Team Switching 🎎
+Prevents users from leaving, joining & creating a team. You can use this option to prevent team changes during a competition
 
 ### Enable Password Reset 🔏
 This enables the "I forgot my password" option in case users forget their password. 
