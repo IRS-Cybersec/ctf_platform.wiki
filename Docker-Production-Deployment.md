@@ -31,7 +31,9 @@ We provide an example `nginx` config file [ctf_platform.conf](https://github.com
 Congratulations! The platform should now be accessible at `YOUR.DOMAIN.COM`. If you want HTTPS , you can consider looking at installing and setting up [Certbot](https://certbot.eff.org/) or [acme.sh](https://github.com/acmesh-official/acme.sh).
 
 ## Remarks
-- If you want to change any part of the platform (such as changing the logo to your own CTF's logo), simply edit the source code & rebuild the docker
+- If you want to change any part of the platform (such as changing the logo to your own CTF's logo), simply edit the source code & **rebuild** the docker ```
+docker-compose up --build
+```
 - **Uploaded files** and **database data** are **saved in volumes permanently** even if you rebuild the docker. If you want to refresh the instance and clear all data, simply run:
 ```
 docker-compose down -v
