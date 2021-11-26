@@ -3,9 +3,9 @@ Challenges can be created/edited/managed via the Admin Panel's Challenges Tab. (
 ### General Notes 📓 
 - All existing transaction records will be **updated with the new score** on edit of a challenge's score.
 - Challenges are all **referenced by their challenge IDs**
-- You can see a full preview of how the challenge modal looks like by clicking on the `Preview` button at the bottom
+- You can see a full preview of how the challenge modal looks like by clicking on the `Preview` button at the bottom of the create/edit challenge page
 
-# Configurable Challenge Properties 🔧 
+# Creating/Editing a Challenge 🔧 
 
 ## Challenge Category 📃 
 Specify the challenge category this challenge will be in. You can either **Select an existing category** or **enter a new category**
@@ -69,13 +69,26 @@ You can delete any numbers of challenges at once via the table editor
 - Any transaction records for that challenge are deleted
 
 # Managing Categories 📃 
+
+## Category Visibility Management 👁️ 
 You can "set the visibility of a category" via the Category Management section. 
 - In V1.1, the visibility of challenges are retained even if you set the visibility of a category. A visible challenge inside a hidden category still **cannot be viewed**
+
+## Category Meta Information Editor ℹ️ 
+You can edit various information for each category by seleting the dropdown:
+- Name
+- Category Image
+- **Category Competition Time**
+  - This option **locks** the category and any challenges in it until the **start time**
+  - After the **end time**, any **new submissions** for that **category** are **rejected**.
+  - Challenges are no longer hidden after the end time
+
 
 # Various settings 🔧 
 
 ## Disable Submissions 🚫 
-Disables any new submissions to challenges. Even for admins. Use this to stop people from submitting after your CTF has ended
+Disables any new submissions to all categories and challenges. Even for admins. Use this to stop people from submitting after your CTF has ended
+- Hints can still be purchased
 
 ## Set Socket Limit 🔢 
 Sets the maximum number of sockets(tabs) that can be connected to the live scoreboard **per account**. This is to help prevent people from hogging up all the sockets for the live scoreboard, especially for large CTFs.
