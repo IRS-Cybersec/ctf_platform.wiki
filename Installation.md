@@ -1,5 +1,3 @@
-***Last updated on 29/9/2021***
-
 We highly recommend deploying Sieberrsec CTF Platform using Docker as it automatically adjusts the settings & downloads the dependencies you need for the platform.
 
 There are 3 types of deployments methods:
