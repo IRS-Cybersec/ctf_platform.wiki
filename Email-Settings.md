@@ -1,6 +1,8 @@
 # General Info ℹ️ 
 Sieberrsec CTF Platform requires an **SMTP server** for functionalities such as **email verification** and **password reset**
 
+The `Test Connection` button uses `Nodemailer`'s test connection function to test whether the SMTP server is ready to send emails
+
 *Note: The enabling of "Forgot Password" and email verification are done in the `Users` tab*
 
 *Note 2: The reason for not relying on email APIs such as Mailgun/Sendgrid is so as to support any SMTP server rather than vendor locking the platform to one API*
