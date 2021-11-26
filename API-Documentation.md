@@ -1,20 +1,13 @@
-***Last updated on 16/9/2021***
-
 *Please check out the sidebar on the right for information on endpoints!*
 
 ## General Notes
 
-The API runs on **(localhost)** port `20001`. 
+The API runs on `localhost:20001` in a **production deployment**
 
-Please check the CORS settings in `api.js`. By default, CORS is set to allow access from any origin.
 
-```javascript
-// Example cors setting if you want to restrict access
-app.use(cors({
-	credentials: true,
-	origin: 'http://localhost'
-}));
-```
+Since version `1.0`, manually setting CORS is no longer required since requests are sent to the same origin
+
+
 MongoDB **Validation** & **Indexes** are **inserted automatically** at the start if they are not detected inside the DB. Please edit `validators.js` and the indexes at the start if you would like to change anything.
 
 ## Responses
