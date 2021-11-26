@@ -40,6 +40,11 @@ docker-compose up --build
 docker-compose down -v
 docker-compose up -d
 ```
+- Updating the platform is as simply as:
+```
+git pull
+docker-compose up --build
+```
 
 ### Edit cache database with `config.json`
 If you want to use pre-saved settings on load, you can create a `config.json` inside `/api` that looks like this:
