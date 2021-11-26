@@ -5,6 +5,8 @@ Sieberrsec CTF Platform requires an **SMTP server** for functionalities such as 
 
 *Note 2: The reason for not relying on email APIs such as Mailgun/Sendgrid is so as to support any SMTP server rather than vendor locking the platform to one API*
 
+An example of [Mailgun's SMTP service](https://help.mailgun.com/hc/en-us/articles/203380100-Where-Can-I-Find-My-API-Key-and-SMTP-Credentials-)
+
 # SMTP Connection Settings 💻 
 
 ## SMTP Host
