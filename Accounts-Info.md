@@ -37,6 +37,11 @@ Account permissions can be changed inside the admin panel by an Admin User. An a
 Prevents new users from signing up on the register page. 
 - Admins can **still create new accounts** via the admin sign up page inside the `Users` admin panel.
 
+### Disable User Logins🚫 
+Prevents non-admin users from logging in
+- **Limitations:** This function will only prevent users that **have yet to login**. Users that are already authenticated and have their token will still be able to access the platform. 
+- If you want to prevent a specific user from accessing the platform, simply delete their account.
+
 ### Disable Admin Scores 💯 🚫 
 Prevents users from seeing the scores of any admins. Useful if you want to hide your admins from affecting the scoreboard
 
