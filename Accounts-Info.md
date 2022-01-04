@@ -70,6 +70,16 @@ Prevents users from leaving, joining & creating a team. You can use this option 
 This enables the "I forgot my password" option in case users forget their password. 
 - **Note:** Please ensure that your SMTP server is correctly setup in `Email Settings`
 
+### User Category Management 🗳️ 
+Add/Remove "User Categories"
+- User categories are used to seperate users into different scoreboards (e.g if you want to seperate university/high school students). 
+- Users can view the scoreboard for a specific category of users inside `Scoreboard` by clicking on the dropdown on the top-right.
+- Users can switch their category inside `Settings`
+
+### Disable Category Switches 🚫
+Prevents users from switching their category inside `Settings`
+- Useful if you want to prevent category changes during a competition 
+
 ### Enable Email Verification 📧
 This forces users to verify their email after creating an account in order to log into the platform
 - This does not affect existing users who might not have previously verified their email before
